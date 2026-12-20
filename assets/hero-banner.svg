@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 270" width="860" height="270" role="img" aria-label="Brandon Cheong — Offensive Security Engineer, Software Engineer, and Educator">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0E14"/>
+      <stop offset="60%" stop-color="#0E131C"/>
+      <stop offset="100%" stop-color="#111824"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3FB950"/>
+      <stop offset="50%" stop-color="#58A6FF"/>
+      <stop offset="100%" stop-color="#3FB950" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#58A6FF" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E2633" stroke-width="0.6" opacity="0.55"/>
+    </pattern>
+    <radialGradient id="greenGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3FB950" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#3FB950" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="858" height="268" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes pulseRing {
+      0% { r: 4; opacity: 0.7; }
+      100% { r: 11; opacity: 0; }
+    }
+    @keyframes scanMove {
+      0% { transform: translateY(-40px); }
+      100% { transform: translateY(290px); }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes line1 {
+      0%, 30% { opacity: 1; transform: translateY(0); }
+      33%, 97% { opacity: 0; transform: translateY(-4px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes line2 {
+      0%, 32% { opacity: 0; transform: translateY(4px); }
+      35%, 63% { opacity: 1; transform: translateY(0); }
+      66%, 100% { opacity: 0; transform: translateY(-4px); }
+    }
+    @keyframes line3 {
+      0%, 65% { opacity: 0; transform: translateY(4px); }
+      68%, 96% { opacity: 1; transform: translateY(0); }
+      99%, 100% { opacity: 0; transform: translateY(-4px); }
+    }
+    @keyframes radarSpin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    @keyframes shimmer {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 0.95; }
+    }
+
+    .dot-core { animation: pulseDot 2.2s ease-in-out infinite; }
+    .dot-ring { animation: pulseRing 2.2s ease-out infinite; }
+    .scanline { animation: scanMove 6.5s linear infinite; }
+    .cursor { animation: blink 1.05s step-end infinite; }
+    .cycle-1 { animation: line1 10.5s ease-in-out infinite; }
+    .cycle-2 { animation: line2 10.5s ease-in-out infinite; }
+    .cycle-3 { animation: line3 10.5s ease-in-out infinite; }
+    .radar-arm { transform-origin: 760px 136px; animation: radarSpin 14s linear infinite; }
+    .badge-glow { animation: shimmer 4s ease-in-out infinite; }
+  </style>
+
+  <!-- Outer card -->
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="860" height="270" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="860" height="270" fill="url(#grid)"/>
+
+    <!-- Subtle ambient glow -->
+    <circle cx="170" cy="115" r="240" fill="url(#greenGlow)"/>
+    <circle cx="750" cy="138" r="210" fill="url(#blueGlow)"/>
+
+    <!-- Animated scanline -->
+    <rect class="scanline" x="0" y="0" width="860" height="36" fill="url(#scanGrad)"/>
+
+    <!-- Right-side subtle radar telemetry graphic -->
+    <g opacity="0.55">
+      <circle cx="760" cy="136" r="56" fill="none" stroke="#212B3A" stroke-width="1"/>
+      <circle cx="760" cy="136" r="38" fill="none" stroke="#212B3A" stroke-width="1" stroke-dasharray="3 3"/>
+      <circle cx="760" cy="136" r="20" fill="none" stroke="#212B3A" stroke-width="1"/>
+      <line x1="704" y1="136" x2="816" y2="136" stroke="#1E2735" stroke-width="1"/>
+      <line x1="760" y1="80" x2="760" y2="192" stroke="#1E2735" stroke-width="1"/>
+      <g class="radar-arm">
+        <path d="M 760 136 L 760 80 A 56 56 0 0 1 804 102 Z" fill="#3FB950" opacity="0.12"/>
+        <line x1="760" y1="136" x2="760" y2="80" stroke="#3FB950" stroke-width="1.2" opacity="0.7"/>
+      </g>
+      <circle cx="760" cy="136" r="2.5" fill="#3FB950"/>
+      <circle cx="786" cy="114" r="2" fill="#58A6FF" class="dot-core"/>
+      <circle cx="738" cy="154" r="2" fill="#F78166" class="dot-core"/>
+    </g>
+
+    <!-- Top telemetry bar -->
+    <rect x="0" y="0" width="860" height="36" fill="#0D1117" opacity="0.85"/>
+    <line x1="0" y1="36" x2="860" y2="36" stroke="#1F2733" stroke-width="1"/>
+
+    <!-- Live status dot -->
+    <circle cx="28" cy="18" r="4" fill="none" stroke="#3FB950" stroke-width="1.2" class="dot-ring"/>
+    <circle cx="28" cy="18" r="3.5" fill="#3FB950" class="dot-core"/>
+    <text x="42" y="22" fill="#8B949E" font-size="11" class="mono" letter-spacing="0.8">ONLINE · SG · GMT+8</text>
+    <text x="836" y="22" fill="#6E7681" font-size="11" text-anchor="end" class="mono" letter-spacing="0.8">FILE // ARC.001 · 1.3521° N, 103.8198° E</text>
+
+    <!-- Corner brackets -->
+    <path d="M 22 60 L 22 50 L 32 50" fill="none" stroke="#30363D" stroke-width="1.5"/>
+    <path d="M 838 60 L 838 50 L 828 50" fill="none" stroke="#30363D" stroke-width="1.5"/>
+    <path d="M 22 246 L 22 256 L 32 256" fill="none" stroke="#30363D" stroke-width="1.5"/>
+    <path d="M 838 246 L 838 256 L 828 256" fill="none" stroke="#30363D" stroke-width="1.5"/>
+
+    <!-- Main Identity -->
+    <text x="40" y="82" fill="#58A6FF" font-size="11.5" class="mono" letter-spacing="1.8">B.C. // OFFENSIVE SECURITY · SOFTWARE · EDUCATION</text>
+    <text x="38" y="130" fill="#F0F6FC" font-size="42" font-weight="700" class="sans" letter-spacing="-0.8">Brandon Cheong</text>
+    <rect x="40" y="143" width="220" height="2.5" rx="1.25" fill="url(#accentBar)"/>
+
+    <!-- Cycling terminal status lines -->
+    <g transform="translate(40, 178)">
+      <text x="0" y="0" fill="#3FB950" font-size="14" class="mono" font-weight="600">&gt;</text>
+
+      <g class="cycle-1">
+        <text x="18" y="0" fill="#C9D1D9" font-size="14" class="mono">offensive_security @ income_insurance — breaking things legally</text>
+      </g>
+      <g class="cycle-2">
+        <text x="18" y="0" fill="#C9D1D9" font-size="14" class="mono">full_stack_builder — rust · typescript · python · go</text>
+      </g>
+      <g class="cycle-3">
+        <text x="18" y="0" fill="#C9D1D9" font-size="14" class="mono">educator — 150+ students trained, grading papers by accident</text>
+      </g>
+    </g>
+
+    <!-- Certs / credentials pills -->
+    <g transform="translate(40, 206)">
+      <rect x="0" y="0" width="66" height="24" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <text x="33" y="16" fill="#3FB950" font-size="11" text-anchor="middle" class="mono" font-weight="600">OSCP+</text>
+
+      <rect x="74" y="0" width="58" height="24" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <text x="103" y="16" fill="#C9D1D9" font-size="11" text-anchor="middle" class="mono">OSWP</text>
+
+      <rect x="140" y="0" width="54" height="24" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <text x="167" y="16" fill="#C9D1D9" font-size="11" text-anchor="middle" class="mono">CHFI</text>
+
+      <rect x="202" y="0" width="76" height="24" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <text x="240" y="16" fill="#C9D1D9" font-size="11" text-anchor="middle" class="mono">PSPO II</text>
+
+      <rect x="286" y="0" width="88" height="24" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <text x="330" y="16" fill="#C9D1D9" font-size="11" text-anchor="middle" class="mono">ISO 27001</text>
+
+      <rect x="386" y="0" width="108" height="24" rx="5" fill="#161B22" stroke="#263142" stroke-width="1" class="badge-glow"/>
+      <text x="440" y="16" fill="#58A6FF" font-size="11" text-anchor="middle" class="mono">200% CLOWN</text>
+    </g>
+
+    <!-- Bottom-right TTY prompt -->
+    <text x="802" y="222" fill="#6E7681" font-size="11.5" text-anchor="end" class="mono">TTY1$_</text>
+    <rect x="806" y="211" width="7" height="13" rx="1" fill="#3FB950" class="cursor"/>
+  </g>
+
+  <!-- Crisp border -->
+  <rect x="1" y="1" width="858" height="268" rx="14" fill="none" stroke="#212836" stroke-width="1.2"/>
+</svg>

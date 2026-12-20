@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 16" width="860" height="16" role="presentation">
+  <defs>
+    <linearGradient id="pulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3FB950" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#3FB950" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#58A6FF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="lineClip">
+      <rect x="0" y="7" width="860" height="2" rx="1"/>
+    </clipPath>
+  </defs>
+  <style>
+    @keyframes sweep {
+      0% { transform: translateX(-220px); }
+      100% { transform: translateX(920px); }
+    }
+    .beam { animation: sweep 5.5s ease-in-out infinite; }
+  </style>
+  <rect x="0" y="7.5" width="860" height="1" fill="#212836"/>
+  <g clip-path="url(#lineClip)">
+    <rect class="beam" x="0" y="7" width="180" height="2" fill="url(#pulse)"/>
+  </g>
+</svg>
